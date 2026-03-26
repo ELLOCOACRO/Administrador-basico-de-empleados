@@ -259,7 +259,7 @@ while True:
 
      
     except Exception as e:
-        raise print("Error en el menu 2: {}".format(e))    
+        print("Error en el menu 2: {}".format(e))    
             
      
 
@@ -440,7 +440,7 @@ while True:
        while True:
            
           print("<Presione <<ENTER>> para salir> \n")
-          print("Ingresa el ID del empleadoa borrar")
+          print("Ingresa el ID del empleado a borrar")
            
           #Solicitar id del empleado y filtrar segun las sigtes condiciones:
           id_empleado, error = convertir_numero(input(">> "), int)
